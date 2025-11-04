@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casting de Modelos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="style3.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        purple: {
+                            500: '#7e22ce',
+                            600: '#6b21a8',
+                            700: '#581c87'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #000;
+            color: #fff;
+        }
+        .model-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(126, 34, 206, 0.3);
+        }
+        input, select {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body class="min-h-screen font-sans">
+    <!-- Cabeçalho -->
+   <nav class="flex items-center justify-between px-6 py-4 bg-black bg-opacity-90 border-b border-purple-900">
+    <!-- Logo à esquerda -->
+    <div class="flex items-center space-x-2">
+    <i data-feather="star" class="text-purple-500"></i>
+    <a href="home.html" class="text-2xl font-bold bg-gradient-to-r from-purple-500 to-purple-300 bg-clip-text text-transparent">
+      STARS MODELS
+    </a>
+  </div>
+
+   </nav>
+    <!-- Conteiner -->
+    <main class="container mx-auto px-4 py-8">
+        <div class="flex flex-col lg:flex-row gap-8">
+            <!-- Filtros -->
+            <div class="lg:w-1/4">
+                <div class="bg-gray-900 rounded-xl p-6 border border-purple-500/30 sticky top-32">
+                    <h2 class="text-xl font-bold text-purple-400 mb-4">Filtrar Modelos</h2>
+                    
+                    <!-- Barra de Pesquisa -->
+                    <div class="mb-6">
+                        <div class="relative">
+                            <input type="text" placeholder="Buscar modelo..." 
+                                class="w-full px-4 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500 pl-10">
+                            <i data-feather="search" class="absolute left-3 top-3 text-gray-400"></i>
+                        </div>
+                    </div>
+
+                    <!-- Formulário de Filtros/ Pesquisa -->
+                    <form class="space-y-4">
+                        <div>
+                            <label for="nome" class="block text-gray-300 mb-1">Nome</label>
+                            <input type="text" id="nome" 
+                                class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label for="idade-min" class="block text-gray-300 mb-1">Idade mínima</label>
+                                <input type="number" id="idade-min" min="16" 
+                                    class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                            </div>
+                            <div>
+                                <label for="idade-max" class="block text-gray-300 mb-1">Idade máxima</label>
+                                <input type="number" id="idade-max" min="16" 
+                                    class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="profissao" class="block text-gray-300 mb-1">Tipo de Profissão</label>
+                            <select id="profissao" 
+                                class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                                <option value="">Todos</option>
+                                <option value="comercial">Modelo Comercial</option>
+                                <option value="fashion">Modelo Fashion</option>
+                                <option value="ator">Ator</option>
+                                <option value="Atriz">Atriz</option>
+                                <option value="alta-costura">Alta Costura</option>
+                                <option value="fitness">Fitness</option>
+                                <option value="plus-size">Plus Size</option>
+                                <option value="kids">Kids</option>
+                                <option value="adolecente">Adolecentes</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="genero" class="block text-gray-300 mb-1">Gênero</label>
+                            <select id="genero" 
+                                class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                                <option value="">Todos</option>
+                                <option value="feminino">Feminino</option>
+                                <option value="masculino">Masculino</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label for="altura-min" class="block text-gray-300 mb-1">Altura mín. (1,0m)</label>
+                                <input type="number" id="altura-min" 
+                                    class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                            </div>
+                            <div>
+                                <label for="altura-max" class="block text-gray-300 mb-1">Altura máx. (cm)</label>
+                                <input type="number" id="altura-max" 
+                                    class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                            </div>
+                        </div>
+
+                        <div class="pt-4">
+                            <button type="submit" 
+                                class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-2 px-4 rounded-lg transition duration-300 flex items-center justify-center space-x-2">
+                                <span>Filtrar</span>
+                                <i data-feather="filter" class="w-4 h-4"></i>
+                            </button>
+                            <button type="reset" 
+                                class="w-full mt-2 bg-gray-800 hover:bg-gray-700 text-white py-2 px-4 rounded-lg transition duration-300 flex items-center justify-center space-x-2">
+                                <span>Limpar</span>
+                                <i data-feather="x" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Galeria de Modelos/ Fotos dos Modelos da Agencia  de 1 à 4 são modelos fashion-->
+            <div class="lg:w-3/4">
+                <div class="bg-gray-900 rounded-xl p-6 border border-purple-500/30 mb-6">
+                    <div class="flex justify-between items-center mb-6">
+                        <h2 class="text-2xl font-bold text-purple-400">Modelos Disponíveis</h2>
+                        <span class="text-gray-400">20 resultados</span>
+                    </div>
+
+                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6">
+                        <!-- Modelo 1 -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2018/04/05/09/32/portrait-3292287_960_720.jpg" alt="Modelo 1" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Ana Clara</h3>
+                                <p class="text-gray-300 text-sm">23 anos • 1.78m</p>
+                                <p class="text-purple-400 text-sm mt-1">Modelo Fashion</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 2 -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2021/06/04/10/29/man-6309454_1280.jpg" alt="Modelo 2" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Bruno Martins</h3>
+                                <p class="text-gray-300 text-sm">25 anos • 1.85m</p>
+                                <p class="text-purple-400 text-sm mt-1">Modelo Fashion</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 3 -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2018/03/06/22/57/portrait-3204843_1280.jpg" alt="Modelo 3" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Camila Silva</h3>
+                                <p class="text-gray-300 text-sm">21 anos • 1.75m</p>
+                                <p class="text-purple-400 text-sm mt-1">Modelo Fashion</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 4 -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2024/09/21/17/13/blond-9064534_960_720.png" alt="Modelo 4" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Danilo Costa</h3>
+                                <p class="text-gray-300 text-sm">22 anos • 1.88m</p>
+                                <p class="text-purple-400 text-sm mt-1">Modelo Fashion</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 5 Modelos Comerciais -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2017/07/12/22/52/woman-2498668_1280.jpg" alt="Modelo 5" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Fernanda Lima</h3>
+                                <p class="text-gray-300 text-sm">19 anos • 1.70m</p>
+                                <p class="text-purple-400 text-sm mt-1">Modelo Comercial</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 6 -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2023/01/04/10/04/man-7696365_1280.jpg" alt="Modelo 6" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Gabriel Alves</h3>
+                                <p class="text-gray-300 text-sm">20 anos • 1.82m</p>
+                                <p class="text-purple-400 text-sm mt-1">Modelo Comercial</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 7 -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2024/07/08/17/54/model-8881740_1280.jpg" alt="Modelo 7" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Isabela Santos</h3>
+                                <p class="text-gray-300 text-sm">20 anos • 1.77m</p>
+                                <p class="text-purple-400 text-sm mt-1">Modelo Comercial</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 8 -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2023/09/19/15/42/ai-generated-8262934_1280.jpg" alt="Modelo 8" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">José Carlos</h3>
+                                <p class="text-gray-300 text-sm">26 anos • 1.90m</p>
+                                <p class="text-purple-400 text-sm mt-1">Modelo Comercial</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 9 Modelos Atores e Atrizes -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2017/08/09/13/35/model-2614569_1280.jpg" alt="Modelo 9" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Larissa Menezes</h3>
+                                <p class="text-gray-300 text-sm">24 anos • 1.74m</p>
+                                <p class="text-purple-400 text-sm mt-1">Atriz</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 10 -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2021/06/17/01/32/man-6342455_1280.jpg" alt="Modelo 10" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Marcos Vinícius</h3>
+                                <p class="text-gray-300 text-sm">27 anos • 1.83m</p>
+                                <p class="text-purple-400 text-sm mt-1">Ator</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 11 -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2016/06/06/17/05/woman-1439909_640.jpg" alt="Modelo 11" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Natália Ferreira</h3>
+                                <p class="text-gray-300 text-sm">24 anos • 1.65</p>
+                                <p class="text-purple-400 text-sm mt-1">Atriz</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 12 -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2022/06/09/12/45/man-7252503_960_720.jpg" alt="Modelo 12" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Otávio Henrique</h3>
+                                <p class="text-gray-300 text-sm">50 anos • 1.70</p>
+                                <p class="text-purple-400 text-sm mt-1">Ator</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 13 Plus size, -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2017/09/07/15/46/young-model-2725720_960_720.jpg" alt="Modelo 13" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Patrícia Gomes</h3>
+                                <p class="text-gray-300 text-sm">25 anos • 1.65m</p>
+                                <p class="text-purple-400 text-sm mt-1">Plus size</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 14 -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2023/03/09/20/43/man-7840866_1280.jpg" alt="Modelo 14" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Rafael Souza</h3>
+                                <p class="text-gray-300 text-sm">25 anos • 1.84m</p>
+                                <p class="text-purple-400 text-sm mt-1">Plus size</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 15 -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2023/12/13/03/21/ai-generated-8446222_1280.jpg" alt="Modelo 15" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Simone Almeida</h3>
+                                <p class="text-gray-300 text-sm">21 anos • 1.72m</p>
+                                <p class="text-purple-400 text-sm mt-1">Plus size</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 16  -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2015/07/20/13/01/man-852770_1280.jpg" alt="Modelo 16" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Thiago Mendonça</h3>
+                                <p class="text-gray-300 text-sm">26 anos • 1.87m</p>
+                                <p class="text-purple-400 text-sm mt-1">Plus size</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 17  ALta Costura -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2025/09/28/12/42/wallpaper-9860463_1280.jpg" alt="Modelo 17" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Valentina Castro</h3>
+                                <p class="text-gray-300 text-sm">20 anos • 1.73m</p>
+                                <p class="text-purple-400 text-sm mt-1">Alta Costura</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 18 -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2024/11/08/05/28/man-9182458_1280.jpg" alt="Modelo 18" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">William Santos</h3>
+                                <p class="text-gray-300 text-sm">24 anos • 1.89m</p>
+                                <p class="text-purple-400 text-sm mt-1">Alta Costura</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 19 -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2024/09/25/18/22/ai-generated-9074220_640.jpg" alt="Modelo 19" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Yasmin Oliveira</h3>
+                                <p class="text-gray-300 text-sm">22 anos • 1.78m</p>
+                                <p class="text-purple-400 text-sm mt-1">Alta Costura</p>
+                            </div>
+                        </div>
+
+                        <!-- Modelo 20 -->
+                        <div class="model-card bg-gray-800 rounded-lg overflow-hidden border border-purple-500/30 transition duration-300">
+                            <div class="h-48 overflow-hidden">
+                                <img src="https://cdn.pixabay.com/photo/2025/03/22/02/40/ai-generated-9486125_640.jpg" alt="Modelo 20" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-white">Zeca Pagodinho</h3>
+                                <p class="text-gray-300 text-sm">29 anos • 1.80m</p>
+                                <p class="text-purple-400 text-sm mt-1">Alta Costura</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Botão Carregar Mais -->
+                    <div class="mt-8 text-center">
+                        <button class="bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300 inline-flex items-center space-x-2">
+                            <span>Carregar Mais Modelos</span>
+                            <i data-feather="plus" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+<!-- Footer rodapé-->
+    <footer class="bg-black py-12 border-t border-purple-900">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-feather="star" class="text-purple-500"></i>
+                        <h2 class="text-xl font-bold text-white">STARS MODELS</h2>
+                    </div>
+                    <p class="text-purple-300 max-w-xs">
+                        Transformando sonhos em realidade na passarela desde 2010.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Empresa</h3>
+                        <ul class="space-y-2">
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Sobre nós</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Notícias</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Nosso Casting</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Links</h3>
+                        <ul class="space-y-2">
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Faça Parte</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Termos</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Privacidade</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Contato</h3>
+                        <ul class="space-y-2">
+                            <li class="text-purple-300">StarsModels@gmail.com</li>
+                            <li class="text-purple-300">+55 61 98765-4321</li>
+                            <li class="text-purple-300">Brasília, Brasil</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- Redes Sociais-->
+            <div class="border-t border-purple-900 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-purple-400 mb-4 md:mb-0">© 2025 Stars Models. Todos os direitos reservados.</p>
+                <div class="flex space-x-6">
+                    <a href="https://www.instagram.com/"><i data-feather="instagram" class="text-purple-400 hover:text-white transition"></i></a>
+                    <a href="https://www.facebook.com/?locale=pt_BR"><i data-feather="facebook" class="text-purple-400 hover:text-white transition"></i></a>
+                    <a href="https://www.youtube.com/"><i data-feather="youtube" class="text-purple-400 hover:text-white transition"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <!--Cabeça do sistema/Cabeçalho-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stars Models</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  
+ 
+    <!--Css-->
+    <style>
+        /* Importa a fonte 'Montserrat' do Google Fonts com pesos 400, 500 e 700 
+        'Montserrat':fonte que foi importada.
+        pesos da fonte que serão carregados (normal, médio, negrito).*/
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+        body {
+            /*família de fontes (tipo de letra) e o 
+            overflow- controla o que acontece se o conteúdo ultrapassar a largura da tela na horizontal (eixo x).*/
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+        }
+        .hero-gradient {
+            /*classe pode ser aplicada a qualquer elemento HTML*/
+            background: linear-gradient(135deg, #1a1a1a 0%, #4a1a7a 100%);
+        }
+        .btn-hover-effect:hover {
+            /*classe que será usada em botões ou elementos interativos.*/
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+
+<!--Corpo do sistema-->
+<body class="bg-black text-white">
+    <!-- Navbar  barra de navegação  -->
+    <nav class="flex justify-between items-center px-6 py-4 bg-black bg-opacity-90 border-b border-purple-900">
+        <div class="flex items-center space-x-2">
+            <i data-feather="star" class="text-purple-500"></i>
+            <h1 class="text-2xl font-bold bg-gradient-to-r from-purple-500 to-purple-300 bg-clip-text text-transparent">STARS MODELS</h1>
+        </div>
+        
+        <div class="flex space-x-4">
+            <a href="login.html" class="px-4 py-2 rounded-full bg-purple-600 hover:bg-purple-700 transition duration-300 text-white">Login</a>
+
+            <a href="cadastro.php" class="px-4 py-2 rounded-full bg-purple-600 hover:bg-purple-700 transition duration-300">Cadastrar</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section tudo que vai mostrar-->
+    <section class="relative hero-gradient min-h-screen flex items-center">
+        <div class="absolute inset-0 overflow-hidden">
+            <img src="https://cdn.pixabay.com/photo/2016/11/19/20/17/catwalk-1840941_1280.jpg" alt="Modelos desfilando" class="w-full h-full object-cover opacity-30">
+        </div>
+        
+        <div class="container mx-auto px-6 z-10">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                        <span class="bg-gradient-to-r from-white to-purple-300 bg-clip-text text-transparent">BRILHE NA</span><br>
+                        <span class="bg-gradient-to-r from-purple-400 to-purple-200 bg-clip-text text-transparent">PASSARELA</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-purple-100 mb-8 max-w-lg">
+                        Junte-se à agência de modelos que está revolucionando a indústria da moda e o marcado no Brasil e no mundo.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="login.html" class="px-8 py-3 rounded-full bg-purple-600 hover:bg-purple-700 transition duration-300 font-medium btn-hover-effect">Inscreva-se</a>
+                    </div>
+                </div>
+                
+             
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex space-x-4">
+            <div class="w-3 h-3 rounded-full bg-purple-400 animate-bounce"></div>
+            <div class="w-3 h-3 rounded-full bg-purple-500 animate-bounce" style="animation-delay: 0.2s"></div>
+            <div class="w-3 h-3 rounded-full bg-purple-600 animate-bounce" style="animation-delay: 0.4s"></div>
+        </div>
+    </section>
+
+    <!-- Footer rodapé-->
+    <footer class="bg-black py-12 border-t border-purple-900">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-feather="star" class="text-purple-500"></i>
+                        <h2 class="text-xl font-bold text-white">STARS MODELS</h2>
+                    </div>
+                    <p class="text-purple-300 max-w-xs">
+                        Transformando sonhos em realidade na passarela desde 2010.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Empresa</h3>
+                        <ul class="space-y-2">
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Sobre nós</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Notícias</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Nosso Casting</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Links</h3>
+                        <ul class="space-y-2">
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Faça Parte</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Termos</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Privacidade</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Contato</h3>
+                        <ul class="space-y-2">
+                            <li class="text-purple-300">StarsModels@gmail.com</li>
+                            <li class="text-purple-300">+55 61 98765-4321</li>
+                            <li class="text-purple-300">Brasília, Brasil</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- Redes Sociais-->
+            <div class="border-t border-purple-900 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-purple-400 mb-4 md:mb-0">© 2025 Stars Models. Todos os direitos reservados.</p>
+                <div class="flex space-x-6">
+                    <a href="https://www.instagram.com/"><i data-feather="instagram" class="text-purple-400 hover:text-white transition"></i></a>
+                    <a href="https://www.facebook.com/?locale=pt_BR"><i data-feather="facebook" class="text-purple-400 hover:text-white transition"></i></a>
+                    <a href="https://www.youtube.com/"><i data-feather="youtube" class="text-purple-400 hover:text-white transition"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        
+        // Simple animation for hero text
+        document.addEventListener('DOMContentLoaded', () => {
+            const heroText = document.querySelector('h1');
+            heroText.style.opacity = '0';
+            heroText.style.transform = 'translateY(20px)';
+            
+            setTimeout(() => {
+                heroText.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+                heroText.style.opacity = '1';
+                heroText.style.transform = 'translateY(0)';
+            }, 300);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+body {
+      /* Cria um degradê linear do roxo (#8A2BE2) para o rosa (#FF69B4) */
+      background: linear-gradient(to right, #8A2BE2, #FF69B4);
+      height: 100vh; /* Ocupa toda a altura da tela */
+      margin: 0;
+    }

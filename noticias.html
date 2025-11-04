@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notícias da Agência</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="style3.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        purple: {
+                            500: '#7e22ce',
+                            600: '#6b21a8',
+                            700: '#581c87'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #000;
+            color: #fff;
+        }
+        .news-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(126, 34, 206, 0.3);
+        }
+    </style>
+</head>
+<body class="min-h-screen font-sans">
+    <!-- Header -->
+    <!-- Cabeçalho -->
+   <nav class="flex items-center justify-between px-6 py-4 bg-black bg-opacity-90 border-b border-purple-900">
+    <!-- Logo à esquerda -->
+    <div class="flex items-center space-x-2">
+    <i data-feather="star" class="text-purple-500"></i>
+    <a href="home.html" class="text-2xl font-bold bg-gradient-to-r from-purple-500 to-purple-300 bg-clip-text text-transparent">
+      STARS MODELS
+    </a>
+  </div>
+
+   </nav>
+
+   
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-purple-400 mb-4">Nossa Agência em Destaque</h2>
+            <p class="text-gray-300 max-w-2xl mx-auto">Confira as últimas notícias, parcerias e conquistas da nossa agência no mundo da moda e entretenimento.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Notícia 1 Capa de revista -->
+            <div class="bg-gray-900 rounded-xl p-6 border border-purple-500/30 transition duration-300 news-card">
+                <div class="mb-4 overflow-hidden rounded-lg">
+                    <img src="https://cdn.pixabay.com/photo/2025/05/18/09/15/ai-generated-9606987_960_720.jpg" alt="Modelo em capa de revista" class="w-full h-48 object-cover">
+                </div>
+                <h3 class="text-xl font-bold text-purple-400 mb-2">Capa da Vogue Brasil</h3>
+                <p class="text-gray-300 mb-4">Nossa modelo estrela foi capa da edição de dezembro da Vogue Brasil, marcando nossa 5ª capa consecutiva na publicação.</p>
+                <div class="flex justify-between items-center text-sm text-gray-400">
+                    <span>15/11/2024</span>
+                    <a href="#" class="text-purple-400 hover:underline">Ler mais</a>
+                </div>
+            </div>
+
+            <!-- Notícia 2 Parceria com a Dior -->
+            <div class="bg-gray-900 rounded-xl p-6 border border-purple-500/30 transition duration-300 news-card">
+                <div class="mb-4 overflow-hidden rounded-lg">
+                    <img src="https://cdn.pixabay.com/photo/2025/03/01/16/23/woman-9440298_960_720.jpg" alt="Parceria com marca" class="w-full h-48 object-cover">
+                </div>
+                <h3 class="text-xl font-bold text-purple-400 mb-2">Parceria com Dior</h3>
+                <p class="text-gray-300 mb-4">Fechamos exclusividade com a Dior para campanhas e desfiles internacionais com 3 de nossos modelos na próxima temporada.</p>
+                <div class="flex justify-between items-center text-sm text-gray-400">
+                    <span>10/10/2025</span>
+                    <a href="#" class="text-purple-400 hover:underline">Ler mais</a>
+                </div>
+            </div>
+
+            <!-- Notícia 3 -->
+            <div class="bg-gray-900 rounded-xl p-6 border border-purple-500/30 transition duration-300 news-card">
+                <div class="mb-4 overflow-hidden rounded-lg">
+                    <img src="https://cdn.pixabay.com/photo/2015/06/27/21/21/prize-823854_1280.jpg" alt="Prêmio recebido" class="w-full h-48 object-cover">
+                </div>
+                <h3 class="text-xl font-bold text-purple-400 mb-2">Prêmio de Agência do Ano!</h3>
+                <p class="text-gray-300 mb-4">Pela 11ª vez consecutiva, fomos eleitos a Melhor Agência de Modelos da América Latina pelo Fashion Awards.</p>
+                <div class="flex justify-between items-center text-sm text-gray-400">
+                    <span>30/10/2023</span>
+                    <a href="#" class="text-purple-400 hover:underline">Ler mais</a>
+                </div>
+            </div>
+
+            <!-- Notícia 4 -->
+            <div class="bg-gray-900 rounded-xl p-6 border border-purple-500/30 transition duration-300 news-card">
+                <div class="mb-4 overflow-hidden rounded-lg">
+                    <img src="https://cdn.pixabay.com/photo/2023/07/07/03/44/woman-8111580_640.jpg" alt="Desfile de moda" class="w-full h-48 object-cover">
+                </div>
+                <h3 class="text-xl font-bold text-purple-400 mb-2">Desfile em Paris</h3>
+                <p class="text-gray-300 mb-4">15 de nossos modelos desfilaram na Paris Fashion Week, com destaque para a coleção inverno 2024 da Chanel.</p>
+                <div class="flex justify-between items-center text-sm text-gray-400">
+                    <span>22/10/2023</span>
+                    <a href="#" class="text-purple-400 hover:underline">Ler mais</a>
+                </div>
+            </div>
+
+            <!-- Notícia 5 -->
+            <div class="bg-gray-900 rounded-xl p-6 border border-purple-500/30 transition duration-300 news-card">
+                <div class="mb-4 overflow-hidden rounded-lg">
+                    <img src="https://cdn.pixabay.com/photo/2014/08/10/22/45/computer-workstations-415138_640.jpg" alt="Novo escritório" class="w-full h-48 object-cover">
+                </div>
+                <h3 class="text-xl font-bold text-purple-400 mb-2">Expansão Internacional</h3>
+                <p class="text-gray-300 mb-4">Inauguramos nosso novo escritório em Milão, consolidando nossa presença no mercado europeu de moda.</p>
+                <div class="flex justify-between items-center text-sm text-gray-400">
+                    <span>14/10/2023</span>
+                    <a href="#" class="text-purple-400 hover:underline">Ler mais</a>
+                </div>
+            </div>
+
+            <!-- Notícia 6 -->
+            <div class="bg-gray-900 rounded-xl p-6 border border-purple-500/30 transition duration-300 news-card">
+                <div class="mb-4 overflow-hidden rounded-lg">
+                    <img src="https://cdn.pixabay.com/photo/2017/08/06/00/27/yoga-2587066_640.jpg" alt="Curiosidades" class="w-full h-48 object-cover">
+                </div>
+                <h3 class="text-xl font-bold text-purple-400 mb-2">Diferenciais Exclusivos</h3>
+                <p class="text-gray-300 mb-4">Nossa agência oferece treinamento exclusivo em desenvolvimento pessoal e preparação psicológica para modelos.</p>
+                <div class="flex justify-between items-center text-sm text-gray-400">
+                    <span>05/10/2023</span>
+                    <a href="#" class="text-purple-400 hover:underline">Ler mais</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Notícia 7 Contrato fechado -->
+            <div class="bg-gray-900 rounded-xl p-6 border border-purple-500/30 transition duration-300 news-card">
+                <div class="mb-4 overflow-hidden rounded-lg">
+                    <img src="https://cdn.pixabay.com/photo/2024/02/06/15/39/ai-generated-8557309_960_720.png" alt="Curiosidades" class="w-full h-48 object-cover">
+                </div>
+                <h3 class="text-xl font-bold text-purple-400 mb-2">Diferenciais Exclusivos</h3>
+                <p class="text-gray-300 mb-4">A Stars Models fechou contrato exclusivo para fornecer 10 talentos que desfilaram na passarela da maison Valentino durante o São Paulo Fashion Week. A curadoria trouxe diversidade de perfis e trouxe uma interpretação brasileira ao minimalismo clássico da grife.
+O desfile teve repercussão imediata nas redes, elevando o perfil internacional dos modelos da agência.</p>
+                <div class="flex justify-between items-center text-sm text-gray-400">
+                    <span>05/10/2023</span>
+                    <a href="#" class="text-purple-500 hover:underline">Ler mais</a>
+                </div>
+            </div>
+        </div>
+
+         <!-- Notícia 8 Aposta do ano -->
+            <div class="bg-gray-900 rounded-xl p-6 border border-purple-500/30 transition duration-300 news-card">
+                <div class="mb-4 overflow-hidden rounded-lg">
+                    <img src="https://cdn.pixabay.com/photo/2023/06/13/18/32/ai-generated-8061569_1280.jpg" alt="Aposta" class="w-full h-48 object-cover">
+                </div>
+                <h3 class="text-xl font-bold text-purple-400 mb-2">Diferenciais Exclusivos</h3>
+                <p class="text-gray-300 mb-4">A Stars Models fez aposta do ano, para o mercado internacional para a próxima temporada.</p>
+                <div class="flex justify-between items-center text-sm text-gray-400">
+                    <span>05/10/2025</span>
+                    <a href="#" class="text-purple-400 hover:underline">Ler mais</a>
+                </div>
+            </div>
+        </div>
+
+         <!-- Notícia 7 Contrato fechado -->
+            <div class="bg-gray-900 rounded-xl p-6 border border-purple-500/30 transition duration-300 news-card">
+                <div class="mb-4 overflow-hidden rounded-lg">
+                    <img src="https://cdn.pixabay.com/photo/2015/08/05/06/55/man-875702_1280.jpg" alt="Curiosidades" class="w-full h-48 object-cover">
+                </div>
+                <h3 class="text-xl font-bold text-purple-400 mb-2">Diferenciais Exclusivos</h3>
+                <p class="text-gray-300 mb-4">A Stars Models fechou contrato exclusivo para fornecer 10 talentos que desfilaram na passarela da maison Valentino durante o São Paulo Fashion Week. A curadoria trouxe diversidade de perfis e trouxe uma interpretação brasileira ao minimalismo clássico da grife.
+O desfile teve repercussão imediata nas redes, elevando o perfil internacional dos modelos da agência.</p>
+                <div class="flex justify-between items-center text-sm text-gray-400">
+                    <span>05/10/2023</span>
+                    <a href="#" class="text-purple-400 hover:underline">Ler mais</a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Destaques Parcerias da agencia -->
+        <div class="mt-16">
+            <h3 class="text-2xl font-bold text-purple-400 mb-6 border-b border-purple-500/30 pb-2">Nossas Marcas Parceiras</h3>
+            <div class="flex flex-wrap justify-center gap-8">
+                <div class="bg-gray-800 p-4 rounded-lg border border-purple-500/20">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOkqA4Tvad397piT6QA-72l09AV_PgNy2SWg&s" alt="Valentino" class="h-16 w-auto mx-auto">
+                </div>
+                <div class="bg-gray-800 p-4 rounded-lg border border-purple-500/20">
+                    <img src="https://mir-s3-cdn-cf.behance.net/project_modules/hd/7d0ecd49047677.58a9cd0803834.jpg" alt="Dior" class="h-16 w-auto mx-auto">
+                </div>
+                <div class="bg-gray-800 p-4 rounded-lg border border-purple-500/20">
+                    <img src="https://logosmarcas.net/wp-content/uploads/2020/05/Prada-Simbolo.jpg" alt="Prada" class="h-16 w-auto mx-auto">
+                </div>
+                <div class="bg-gray-800 p-4 rounded-lg border border-purple-500/20">
+                    <img src="https://media.designrush.com/inspiration_images/732076/conversions/Louis-Vuitton-Logo-SVG-mobile.jpg" alt="Louis Vuitton" class="h-16 w-auto mx-auto">
+                </div>
+                <div class="bg-gray-800 p-4 rounded-lg border border-purple-500/20">
+                    <img src="https://miro.medium.com/1*fQz_VfXm_sAi_6-jbPjp7g.jpeg" alt="Zara" class="h-16 w-auto mx-auto">
+                </div>
+                <div class="bg-gray-800 p-4 rounded-lg border border-purple-500/20">
+                    <img src="https://logos-world.net/wp-content/uploads/2021/11/Vogue-Emblem.png" alt="Vogue" class="h-16 w-auto mx-auto">
+                </div>
+                
+
+                <div class="bg-gray-800 p-4 rounded-lg border border-purple-500/20">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Smart_Fit_logo.svg/2560px-Smart_Fit_logo.svg.png" alt="smartfit" class="h-16 w-auto mx-auto">
+                </div>
+              
+            </div>
+        </div>
+    </main>
+     <footer class="bg-black py-12 border-t border-purple-900">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-feather="star" class="text-purple-500"></i>
+                        <h2 class="text-xl font-bold text-white">STARS MODELS</h2>
+                    </div>
+                    <p class="text-purple-300 max-w-xs">
+                        Transformando sonhos em realidade na passarela desde 2010.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Empresa</h3>
+                        <ul class="space-y-2">
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Sobre nós</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Notícias</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Nosso Casting</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Links</h3>
+                        <ul class="space-y-2">
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Faça Parte</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Termos</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Privacidade</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Contato</h3>
+                        <ul class="space-y-2">
+                            <li class="text-purple-300">StarsModels@gmail.com</li>
+                            <li class="text-purple-300">+55 61 98765-4321</li>
+                            <li class="text-purple-300">Brasília, Brasil</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- Redes Sociais-->
+            <div class="border-t border-purple-900 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-purple-400 mb-4 md:mb-0">© 2025 Stars Models. Todos os direitos reservados.</p>
+                <div class="flex space-x-6">
+                    <a href="https://www.instagram.com/"><i data-feather="instagram" class="text-purple-400 hover:text-white transition"></i></a>
+                    <a href="https://www.facebook.com/?locale=pt_BR"><i data-feather="facebook" class="text-purple-400 hover:text-white transition"></i></a>
+                    <a href="https://www.youtube.com/"><i data-feather="youtube" class="text-purple-400 hover:text-white transition"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

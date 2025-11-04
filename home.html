@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stars Models</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+</head>
+
+<style>
+    /* Fundo degradê */
+    body {
+        margin: 0;
+        min-height: 100vh;
+        background: linear-gradient(135deg, #6b21a8, #ff69b4, #1e293b);
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        background-size: cover;
+        color: white;
+        font-family: 'Inter', sans-serif;
+    }
+
+    /* Hero */
+    .hero-bg {
+        background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                    url('https://cdn.pixabay.com/photo/2016/11/19/20/17/catwalk-1840941_1280.jpg');
+        background-size: cover;
+        background-position: center;
+    }
+
+    /* Cartões de modelos */
+    .model-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 2px -5px rgba(0, 0, 0, 0.1),
+                    0 10px 10px -5px rgba(71, 3, 54, 0.04);
+    }
+
+    /* Logos de clientes */
+    .client-logo {
+        filter: grayscale(100%);
+        transition: all 0.3s ease;
+    }
+    .client-logo:hover {
+        filter: grayscale(0%);
+    }
+</style>
+
+<body class="font-sans antialiased text-white">
+    <!-- Navegação -->
+    <nav class="bg-black shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <div class="flex items-center space-x-2">
+                            <i data-feather="star" class="text-purple-500"></i>
+                            <a href="home.html" class="text-2xl font-bold bg-gradient-to-r from-purple-500 to-purple-300 bg-clip-text text-transparent">
+                                STARS MODELS
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hidden md:ml-10 md:flex md:space-x-8">
+                        <a href="home.html" class="border-purple-600 text-white inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Home</a>
+                        <a href="sobrenos.html" class="border-transparent text-purple-300 hover:border-purple-500 hover:text-white inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Sobre Nós</a>
+                        <a href="casting.html" class="border-transparent text-purple-300 hover:border-purple-500 hover:text-white inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Casting</a>
+                        <a href="portfolio.html" class="border-transparent text-purple-300 hover:border-purple-500 hover:text-white inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Portfólio</a>
+                        <a href="noticias.html" class="border-transparent text-purple-300 hover:border-purple-500 hover:text-white inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Notícias</a>
+                        <a href="contato.html" class="border-transparent text-purple-300 hover:border-purple-500 hover:text-white inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Contato</a>
+                    </div>
+                    <div class="-mr-2 flex items-center md:hidden">
+                        <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-purple-300 hover:text-white hover:bg-purple-800 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-purple-600">
+                            <i data-feather="menu"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Seção Hero -->
+    <div id="hero" class="hero-bg min-h-screen flex items-center px-4 sm:px-6 lg:px-8 py-24">
+        <div class="max-w-7xl mx-auto lg:text-center">
+            <h1 class="text-5xl font-extrabold tracking-tight sm:text-6xl lg:text-7xl mb-6" data-aos="fade-down">
+                STARS MODELS 
+            </h1>
+            <p class="mt-6 text-xl max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+                Descubra os melhores talentos da indústria de modelos. Conectando modelos excepcionais com marcas de classe mundial.
+            </p>
+            <div class="mt-10" data-aos="fade-up" data-aos-delay="200">
+                <a href="contato.html" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-purple-700 bg-purple-300 hover:bg-purple-400">
+                    Junte-se à Agência
+                </a>
+                <a href="casting.html" class="ml-4 inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-purple-700 hover:bg-purple-800">
+                    Ver Talentos
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Seção Portfólio -->
+    <div class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold text-white sm:text-4xl" data-aos="fade-up">
+                    NOSSO PORTFÓLIO
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-purple-300 mx-auto" data-aos="fade-up" data-aos-delay="100">
+                    Confiado pelas principais marcas do mundo
+                </p>
+            </div>
+
+            <div class="mt-16 grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-4">
+                <div class="col-span-1 flex justify-center" data-aos="zoom-in">
+                    <img class="h-12 client-logo" src="https://i.pinimg.com/474x/87/41/01/8741011b282db255a2fa5eb9acfb8d84.jpg" alt="Dior" />
+                </div>
+                <div class="col-span-1 flex justify-center" data-aos="zoom-in" data-aos-delay="100">
+                    <img class="h-12 client-logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjxIB3vU_Wvth0DYdMVHjohzD6P4y9X72bvA&s" alt="SBT" />
+                </div>
+                <div class="col-span-1 flex justify-center" data-aos="zoom-in" data-aos-delay="200">
+                    <img class="h-12 client-logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTUaftCy9yvEr2Qe4MbXSftRXMsUcQsloABg&s" alt="Zara" />
+                </div>
+                <div class="col-span-1 flex justify-center" data-aos="zoom-in" data-aos-delay="300">
+                    <img class="h-12 client-logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOkqA4Tvad397piT6QA-72l09AV_PgNy2SWg&s" alt="Valentino" />
+                </div>
+                <div class="col-span-1 flex justify-center" data-aos="zoom-in">
+                    <img class="h-12 client-logo" src="https://logos-world.net/wp-content/uploads/2021/11/Vogue-Emblem.png" alt="Vogue" />
+                </div>
+                <div class="col-span-1 flex justify-center" data-aos="zoom-in" data-aos-delay="100">
+                    <img class="h-12 client-logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Mercedes-Logo.svg/2048px-Mercedes-Logo.svg.png" alt="Mercedes-Benz" />
+                </div>
+                <div class="col-span-1 flex justify-center" data-aos="zoom-in" data-aos-delay="200">
+                    <img class="h-12 client-logo" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEwpS89Qh2c3oBVHK4o9-ePqdD6GLXpaEyxHZgR6oqtLyTr0Sb6xa7LgOXFibsWb6_N7_YnTYhhBTyqfjioGFIKw30UVqQZuYWpmnXXIR7c0T-oizmUWyf48jF8SgUxz6Mvc1q5HXQLjj-/w1200-h630-p-k-no-nu/d_g_logo.jpg" alt="Dolce e Gabana" />
+                </div>
+                <div class="col-span-1 flex justify-center" data-aos="zoom-in" data-aos-delay="300">
+                    <img class="h-12 client-logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbovBFWPPgObLecsrfyO5T32O7JDTBTbn4Ig&s" alt="Paris Fashion" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modelos em Destaque -->
+    <div class="py-16 bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold text-white sm:text-4xl" data-aos="fade-up">
+                    MODELOS EM DESTAQUE
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-purple-200 mx-auto" data-aos="fade-up" data-aos-delay="100">
+                    Descubra nossos melhores talentos
+                </p>
+            </div>
+
+            <div class="mt-16 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+                <div class="bg-white rounded-lg overflow-hidden shadow-md model-card transition duration-300" data-aos="fade-up">
+                    <img class="w-full h-64 object-cover" src="https://cdn.pixabay.com/photo/2025/06/11/07/42/creepers-9653850_960_720.jpg" alt="Modelo" />
+                    <div class="p-4">
+                        <h3 class="text-lg font-medium text-purple-900">Lenita Leitão</h3>
+                        <p class="mt-1 text-sm text-purple-700">Modelo de Moda</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg overflow-hidden shadow-md model-card transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <img class="w-full h-64 object-cover" src="https://cdn.pixabay.com/photo/2016/08/11/00/46/business-lady-1584655_1280.jpg" alt="Modelo" />
+                    <div class="p-4">
+                        <h3 class="text-lg font-medium text-purple-900">Sofia Fernandes</h3>
+                        <p class="mt-1 text-sm text-purple-700">Modelo Comercial</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg overflow-hidden shadow-md model-card transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <img class="w-full h-64 object-cover" src="https://cdn.pixabay.com/photo/2023/02/08/06/29/fashion-7775824_1280.jpg" alt="Modelo" />
+                    <div class="p-4">
+                        <h3 class="text-lg font-medium text-purple-900">Carlos Mendes</h3>
+                        <p class="mt-1 text-sm text-purple-700">Ator</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg overflow-hidden shadow-md model-card transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <img class="w-full h-64 object-cover" src="https://cdn.pixabay.com/photo/2022/11/23/07/16/selfie-7611326_640.jpg" alt="Modelo" />
+                    <div class="p-4">
+                        <h3 class="text-lg font-medium text-purple-900">Ana Beatriz</h3>
+                        <p class="mt-1 text-sm text-purple-700">Influenciadora</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-10 text-center">
+                <a href="casting.html" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-purple-700 hover:bg-purple-800">
+                    Ver Todos os Modelos
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé preto -->
+    <footer class="bg-black py-12 border-t border-purple-900">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-feather="star" class="text-purple-500"></i>
+                        <h2 class="text-xl font-bold text-white">STARS MODELS</h2>
+                    </div>
+                    <p class="text-purple-300 max-w-xs">
+                        Transformando sonhos em realidade na passarela desde 2010.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Empresa</h3>
+                        <ul class="space-y-2">
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Sobre nós</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Notícias</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Nosso Casting</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Links</h3>
+                        <ul class="space-y-2">
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Faça Parte</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Termos</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Privacidade</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Contato</h3>
+                        <ul class="space-y-2">
+                            <li class="text-purple-300">StarsModels@gmail.com</li>
+                            <li class="text-purple-300">+55 61 98765-4321</li>
+                            <li class="text-purple-300">Brasília, Brasil</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-purple-900 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-purple-400 mb-4 md:mb-0">© 2025 Stars Models. Todos os direitos reservados.</p>
+                <div class="flex space-x-6">
+                    <a href="https://www.instagram.com/"><i data-feather="instagram" class="text-purple-400 hover:text-white transition"></i></a>
+                    <a href="https://www.facebook.com/?locale=pt_BR"><i data-feather="facebook" class="text-purple-400 hover:text-white transition"></i></a>
+                    <a href="https://www.youtube.com/"><i data-feather="youtube" class="text-purple-400 hover:text-white transition"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>

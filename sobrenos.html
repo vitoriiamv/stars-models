@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nós</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link rel="stylesheet" href="style3.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6b21a8',
+                        secondary: '#000000',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<!-- Cabeçalho -->
+   <nav class="flex items-center justify-between px-6 py-4 bg-black bg-opacity-90 border-b border-purple-900">
+    <!-- Logo à esquerda -->
+    <div class="flex items-center space-x-2">
+    <i data-feather="star" class="text-purple-500"></i>
+    <a href="home.html" class="text-2xl font-bold bg-gradient-to-r from-purple-500 to-purple-300 bg-clip-text text-transparent">
+      STARS MODELS
+    </a>
+  </div>
+
+   </nav>
+<body class="bg-secondary text-white min-h-screen">
+    <div class="max-w-6xl mx-auto px-4 py-12">
+        <h1 class="text-4xl font-bold text-center mb-12 text-purple-300">Sobre a nossa agência</h1>
+
+        <div class="relative overflow-hidden rounded-xl shadow-2xl mb-12 h-96 bg-black">
+            <div class="carousel-slides flex h-full transition-transform duration-500">
+                <div class="min-w-full h-full bg-cover bg-center" style="background-image: url('https://cdn.pixabay.com/photo/2023/07/07/03/44/woman-8111581_960_720.jpg')"></div>
+                <div class="min-w-full h-full bg-cover bg-center" style="background-image: url('https://cdn.pixabay.com/photo/2022/09/20/01/54/models-7466805_960_720.jpg')"></div>
+                <div class="min-w-full h-full bg-cover bg-center" style="background-image: url('https://cdn.pixabay.com/photo/2016/02/19/11/49/model-1209985_640.jpg')"></div>
+            </div>
+            <button class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-black bg-opacity-50 text-white p-2 rounded-full hover:bg-opacity-70 transition" onclick="prevSlide()">
+                <i data-feather="chevron-left"></i>
+            </button>
+            <button class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-black bg-opacity-50 text-white p-2 rounded-full hover:bg-opacity-70 transition" onclick="nextSlide()">
+                <i data-feather="chevron-right"></i>
+            </button>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 mb-12">
+            <div class="bg-primary p-8 rounded-xl shadow-lg">
+                <h2 class="text-2xl font-bold mb-4 text-purple-100">Nossa História</h2>
+                <p class="text-purple-200">Fundada em 2010, a Stars Models Agency nasceu com o propósito de transformar sonhos em carreiras e talentos em referência. Desde o início, acreditamos que a beleza vai além da aparência, ela está na atitude, na confiança e na autenticidade de cada modelo que representamos.Ao longo dos anos, crescemos lado a lado com nossos talentos, construindo uma trajetória marcada por profissionalismo, transparência e resultados reais. Participamos de campanhas publicitárias, desfiles e projetos nacionais e internacionais, consolidando nossa presença no mercado da moda e da publicidade.
+             Hoje, com mais de uma década de experiência, continuamos firmes em nosso compromisso de descobrir novas promessas, impulsionar carreiras e conectar pessoas ao mundo da moda de forma ética e inspiradora.
+             Mais do que uma agência, somos uma família criativa que acredita no poder da imagem, da expressão e da diversidade.</p>
+            </div>
+            <div class="bg-primary p-8 rounded-xl shadow-lg">
+                <h2 class="text-2xl font-bold mb-4 text-purple-100">Nossa Missão</h2>
+                <p class="text-purple-200">Nossa missão é revelar, desenvolver e valorizar talentos, conectando modelos e profissionais da moda às melhores oportunidades do mercado. Buscamos promover a autenticidade, a diversidade e a confiança de cada pessoa que faz parte do nosso casting, transformando potencial em sucesso.
+
+             Trabalhamos com ética, profissionalismo e paixão, oferecendo suporte completo para o crescimento pessoal e profissional de nossos modelos. Acreditamos que cada rosto conta uma história única. Nossa missão fazer com que ela brilhe diante do mundo.</p>
+            </div>
+        </div>
+
+        <div class="bg-primary p-8 rounded-xl shadow-lg">
+            <h2 class="text-2xl font-bold mb-6 text-purple-100 text-center">Nossos Valores</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="text-center">
+                    <i data-feather="star" class="w-8 h-8 mx-auto text-purple-300 mb-3"></i>
+                    <h3 class="font-bold mb-2">Excelência</h3>
+                    <p class="text-sm text-purple-200">Buscamos a perfeição em cada detalhe e projeto</p>
+                </div>
+                <div class="text-center">
+                    <i data-feather="heart" class="w-8 h-8 mx-auto text-purple-300 mb-3"></i>
+                    <h3 class="font-bold mb-2">Paixão</h3>
+                    <p class="text-sm text-purple-200">Amamos o que fazemos e isso reflete em nosso trabalho</p>
+                </div>
+                <div class="text-center">
+                    <i data-feather="users" class="w-8 h-8 mx-auto text-purple-300 mb-3"></i>
+                    <h3 class="font-bold mb-2">Diversidade</h3>
+                    <p class="text-sm text-purple-200">Celebramos a beleza em todas as suas formas</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-12 text-center">
+            <a href="home.html" class="inline-flex items-center px-6 py-3 border border-transparent text-sm font-medium rounded-lg shadow-sm text-white bg-purple-700 hover:bg-purple-800 transition">
+                <i data-feather="arrow-left" class="mr-2"></i>
+                Voltar para o início
+            </a>
+        </div>
+    </div>
+
+     <footer class="bg-black py-12 border-t border-purple-900">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-feather="star" class="text-purple-500"></i>
+                        <h2 class="text-xl font-bold text-white">STARS MODELS</h2>
+                    </div>
+                    <p class="text-purple-300 max-w-xs">
+                        Transformando sonhos em realidade na passarela desde 2010.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Empresa</h3>
+                        <ul class="space-y-2">
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Sobre nós</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Notícias</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Nosso Casting</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Links</h3>
+                        <ul class="space-y-2">
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Faça Parte</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Termos</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Privacidade</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Contato</h3>
+                        <ul class="space-y-2">
+                            <li class="text-purple-300">StarsModels@gmail.com</li>
+                            <li class="text-purple-300">+55 61 98765-4321</li>
+                            <li class="text-purple-300">Brasília, Brasil</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- Redes Sociais-->
+            <div class="border-t border-purple-900 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-purple-400 mb-4 md:mb-0">© 2025 Stars Models. Todos os direitos reservados.</p>
+                <div class="flex space-x-6">
+                    <a href="https://www.instagram.com/"><i data-feather="instagram" class="text-purple-400 hover:text-white transition"></i></a>
+                    <a href="https://www.facebook.com/?locale=pt_BR"><i data-feather="facebook" class="text-purple-400 hover:text-white transition"></i></a>
+                    <a href="https://www.youtube.com/"><i data-feather="youtube" class="text-purple-400 hover:text-white transition"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        
+        // Carousel functionality
+        let currentSlide = 0;
+        const slides = document.querySelector('.carousel-slides');
+        const totalSlides = 3;
+
+        function updateSlide() {
+            slides.style.transform = `translateX(-${currentSlide * 100}%)`;
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            updateSlide();
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            updateSlide();
+        }
+
+        // Auto-rotate slides every 5 seconds
+        setInterval(nextSlide, 5000);
+    </script>
+</body>
+</html>

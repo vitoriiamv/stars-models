@@ -1,0 +1,332 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style3.css">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#6b21a8',
+              secondary: '#1e293b',
+            }
+          }
+        }
+      }
+    </script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-secondary text-white font-sans">
+    <!-- Cabeçalho -->
+   <nav class="flex items-center justify-between px-6 py-4 bg-black bg-opacity-90 border-b border-purple-900">
+    <!-- Logo à esquerda -->
+    <div class="flex items-center space-x-2">
+    <i data-feather="star" class="text-purple-500"></i>
+    <a href="home.html" class="text-2xl font-bold bg-gradient-to-r from-purple-500 to-purple-300 bg-clip-text text-transparent">
+      STARS MODELS
+    </a>
+  </div>
+   </nav>
+        
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-black/60 z-10"></div>
+        <img src="https://cdn.pixabay.com/photo/2022/10/08/02/36/fashion-show-7506158_1280.jpg" alt="Modelos Desfilandos" class="absolute w-full h-full object-cover">
+        
+        <div class="relative z-20 text-center px-4">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-300">
+                Entre em contato e junte-se a nós
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">
+              Revelando talentos, criando estrelas.
+            </p>
+            <a href="#contato" class="bg-primary hover:bg-purple-800 text-white font-bold py-3 px-8 rounded-full transition duration-300 inline-flex items-center">
+                Fale Conosco <i data-feather="arrow-right" class="ml-2"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="py-20 px-4">
+  <div class="max-w-6xl mx-auto bg-gray-900/70 backdrop-blur-sm p-10 rounded-xl shadow-2xl border border-purple-700/50">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-4xl font-bold mb-6">Nossa Agência</h2>
+                <p class="text-lg mb-6 text-gray-300">
+                    Somos uma equipe apaixonada por criar novos trabalhos e obter resultados extraordinarios.
+                </p>
+                <div class="space-y-4">
+                    <div class="flex items-start">
+                        <i data-feather="check-circle" class="text-primary mr-3 mt-1"></i>
+                        <p>Descubra os modelos que farão seu projeto brilhar.</p>
+                    </div>
+                    <div class="flex items-start">
+                        <i data-feather="check-circle" class="text-primary mr-3 mt-1"></i>
+                        <p>Conecte-se com os melhores talentos da moda agora.</p>
+                    </div>
+                    <div class="flex items-start">
+                        <i data-feather="check-circle" class="text-primary mr-3 mt-1"></i>
+                        <p>Comece a conhecer os rostos que definirão tendências e a sua marca!</p>
+                    </div>
+                </div>
+            </div>
+            <!--Foto de modelos ao lado sobre agência-->
+            <div class="relative">
+                <div class="absolute -inset-4 bg-primary/20 rounded-xl"></div>
+                <img src="https://cdn.pixabay.com/photo/2024/10/08/08/20/women-9104744_1280.jpg" alt="Modelos trabalhando" class="relative rounded-lg w-full h-auto z-10">
+            </div>
+        </div>
+    </section>
+
+    <!-- Informações e Contato -->
+    <section id="contato">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-4xl font-bold mb-12 text-center">Entre em Contato</h2>
+
+    <div class="grid md:grid-cols-2 gap-12">
+      <!-- Caixa de informações -->
+      <div class="bg-gray-900/70 backdrop-blur-sm p-8 rounded-xl shadow-2xl border border-purple-700/50">
+        <h3 class="text-2xl font-bold mb-6">Informações</h3>
+        <div class="space-y-6">
+          <div class="flex items-start">
+            <i data-feather="map-pin" class="text-primary mr-4 mt-1"></i>
+            <div>
+              <h4 class="font-bold">Endereço</h4>
+              <p class="text-gray-300">Asa Norte, Prédio Imperial<br>Brasília - DF</p>
+            </div>
+          </div>
+          <div class="flex items-start">
+            <i data-feather="mail" class="text-primary mr-4 mt-1"></i>
+            <div>
+              <h4 class="font-bold">Email</h4>
+              <p class="text-gray-300">starsmodels@gmail.com</p>
+            </div>
+          </div>
+          <div class="flex items-start">
+            <i data-feather="phone" class="text-primary mr-4 mt-1"></i>
+            <div>
+              <h4 class="font-bold">Telefone</h4>
+              <p class="text-gray-300">+55 61 98765-4321</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+
+      <!-- Formulário -->
+       <form action="pagcontato.php" method="POST" class="space-y-6 bg-gray-900/70 backdrop-blur-sm p-8 rounded-xl shadow-2xl border border-purple-700/50">
+        <div class="grid grid-cols-2 gap-4">
+          <div>
+            <label for="nome" class="block mb-2">Nome Completo</label>
+            <input type="text" id="nome" name="nome" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
+            placeholder="Seu nome completo">
+          </div>
+          <div>
+            <label for="email" class="block mb-2">Email</label>
+            <input type="email" id="email" name="email" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
+            placeholder="Seu email" >
+          </div>
+        </div>
+      <div>
+        <label for="telefone" class="block mb-2">Telefone</label>
+         <input 
+            type="tel" 
+            id="telefone" 
+            name="telefone"
+            placeholder="(99) 99999-9999" 
+            pattern="[0-9]{8,15}" 
+            class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
+            required>
+      </div>
+
+        <div>
+          <label for="mensagem" class="block mb-2">Mensagem</label>
+          <textarea id="mensagem" name="mensagem"  rows="4" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
+          placeholder="Esceva uma mensagem..." ></textarea>
+        </div>
+        <button type="submit" class="w-full bg-primary hover:bg-purple-800 text-white font-bold py-3 px-4 rounded-lg transition duration-300">
+          Enviar Mensagem
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Seção de Localização -->
+<section class="py-20 px-4">
+  <div class="max-w-5xl mx-auto bg-gray-900/70 backdrop-blur-sm p-8 rounded-xl shadow-2xl border border-purple-700/50">
+    
+    <h2 class="text-4xl font-bold mb-8 text-center">Nossa Localização</h2>
+    
+    <p class="text-center text-gray-300 mb-8 max-w-2xl mx-auto">
+      Estamos localizados em Brasília, prontos para te receber com todo o profissionalismo.
+    </p>
+
+    <!-- Caixa do mapa -->
+    <div class="rounded-xl overflow-hidden border border-purple-700/50 shadow-lg">
+      <iframe
+        class="w-full h-96"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3837.883949853814!2d-47.8844715!3d-15.7974962!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935a3b1bce77d52b%3A0x9b9a95f22b9b9329!2sAsa%20Norte%2C%20Bras%C3%ADlia%20-%20DF!5e0!3m2!1spt-BR!2sbr!4v1698000000000!5m2!1spt-BR!2sbr"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- Junte-se a agência formulário -->
+    <section class="py-20 px-4 bg-gradient-to-br ">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center">Junte-se à Agência</h2>
+            
+            <form action="processar_candidato.php" method="POST" enctype="multipart/form-data" id="joinForm" class="space-y-6 bg-gray-900/70 backdrop-blur-sm p-8 rounded-xl shadow-2xl border border-purple-700/50">
+
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label for="nome" class="block mb-2">Nome Completo</label>
+                        <input type="text" id="nome" name="nome" required class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
+                        placeholder="Seu nome completo" >
+                    </div>
+                    <div>
+                        <label for= "E-mail" class="block mb-2">E-mail</label>
+                        <input type="e-mail" id="E-mail" name="e-mail" required class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
+                       placeholder="Seu e-mail">
+                    </div>
+                </div>
+                <!--Area de interesse-->
+                <div>
+                    <label for="cargo" class="block mb-2">Área de Interesse</label>
+                    <select id="cargo" name="cargo" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                        <option value="" disabled selected>Selecione uma opção</option>
+                        <option value="comercial">Modelo Comercial</option>
+                        <option value="fashion">Modelo Fashion</option>
+                        <option value="atriz">Atriz</option>
+                        <option value="ator">Ator</option>
+                        <option value="Influencer">Influencer</option>
+                        <option value="outro">Outro</option>
+                    </select>
+                </div>
+                
+                <div>
+                    <label for="medidas" class="block mb-2">Medidas</label>
+                    <input type="medidas" id="medidas" name="medidas" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
+                    placeholder="Altura, cintura, busto...">
+                </div>
+                
+                <div>
+                    <label for="joinFotos" class="block mb-2">Fotos do seu trabalho (opcional)</label>
+                    <input type="file" id="joinFotos" accept="image/*" multiple class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary file:mr-4 file:py-2 file:px-4 file:bg-primary/50 file:border-0 file:text-white file:rounded-lg">
+                </div>
+                
+                <div>
+                    <label for="joinSobre" class="block mb-2">Conte-nos sobre você</label>
+                    <textarea id="joinSobre" rows="4" required class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"></textarea>
+                </div>
+                
+                <button type="submit" class="w-full bg-primary hover:bg-purple-800 text-white font-bold py-3 px-4 rounded-lg transition duration-300 flex items-center justify-center">
+                    <i data-feather="send" class="mr-2"></i> Enviar Candidatura
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Seção Termos e Condições -->
+<section class="py-12 px-4">
+  <div class="max-w-4xl mx-auto bg-gray-900/70 backdrop-blur-sm p-8 rounded-xl shadow-2xl border border-purple-700/50">
+    <h2 class="text-3xl font-bold mb-6 text-center">Nossos Termos e Condições</h2>
+    <p class="text-gray-300 text-center">
+      Leia atentamente nossos termos antes de utilizar nossos serviços. Ao continuar, você concorda com todas as regras e políticas definidas.
+    </p>
+    <div class="mt-6 text-center">
+      <a href="termos.html" class="inline-block bg-primary hover:bg-purple-800 text-white font-bold py-2 px-6 rounded-lg transition duration-300">
+        Ler Termos
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Seção Contrato -->
+<section class="py-12 px-4">
+  <div class="max-w-4xl mx-auto bg-gray-900/70 backdrop-blur-sm p-8 rounded-xl shadow-2xl border border-purple-700/50">
+    <h2 class="text-3xl font-bold mb-6 text-center">Nosso Contrato</h2>
+    <p class="text-gray-300 text-center">
+      Consulte nosso contrato para entender todas as condições de parceria e serviços oferecidos pela agência.
+    </p>
+    <div class="mt-6 text-center">
+      <a href="contrato.html" class="inline-block bg-primary hover:bg-purple-800 text-white font-bold py-2 px-6 rounded-lg transition duration-300">
+        Ler Contrato
+      </a>
+    </div>
+  </div>
+</section>
+ <!--Footer rodapé-->
+    <footer class="bg-black py-12 border-t border-purple-900">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-feather="star" class="text-purple-500"></i>
+                        <h2 class="text-xl font-bold text-white">STARS MODELS</h2>
+                    </div>
+                    <p class="text-purple-300 max-w-xs">
+                        Transformando sonhos em realidade na passarela desde 2025.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Empresa</h3>
+                        <ul class="space-y-2">
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Sobre nós</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Notícias</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Nosso Casting</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Links</h3>
+                        <ul class="space-y-2">
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Faça Parte</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Termos</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Privacidade</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Contato</h3>
+                        <ul class="space-y-2">
+                            <li class="text-purple-300">StarsModels@gmail.com</li>
+                            <li class="text-purple-300">+55 61 98765-4321</li>
+                            <li class="text-purple-300">Brasília, Brasil</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- Redes Sociais-->
+            <div class="border-t border-purple-900 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-purple-400 mb-4 md:mb-0">© 2025 Stars Models. Todos os direitos reservados.</p>
+                <div class="flex space-x-6">
+                    <a href="https://www.instagram.com/"><i data-feather="instagram" class="text-purple-400 hover:text-white transition"></i></a>
+                    <a href="https://www.facebook.com/?locale=pt_BR"><i data-feather="facebook" class="text-purple-400 hover:text-white transition"></i></a>
+                    <a href="https://www.youtube.com/"><i data-feather="youtube" class="text-purple-400 hover:text-white transition"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+   
+
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

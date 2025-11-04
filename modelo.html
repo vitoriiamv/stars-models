@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Modelos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        purple: {
+                            500: '#7e22ce',
+                            600: '#6b21a8',
+                            700: '#581c87'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #000;
+            color: #fff;
+        }
+        input, select, textarea {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+        .portfolio-upload {
+            border: 2px dashed #7e22ce;
+        }
+    </style>
+</head>
+<body class="min-h-screen font-sans">
+    <!-- Header -->
+    <header class="bg-black border-b border-purple-500 sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-6 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i data-feather="user" class="text-purple-500"></i>
+                <h1 class="text-xl font-bold text-white">Cadastro Exclusivo para Modelos</h1>
+            </div>
+            <a href="cadastro.html" class="text-purple-400 hover:text-purple-300 transition duration-300">
+                <i data-feather="home" class="w-5 h-5"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8 max-w-3xl">
+        <div class="bg-gray-900 rounded-xl p-6 shadow-lg border border-purple-500/30">
+            <h2 class="text-2xl font-bold text-purple-400 mb-6">Formulário para Modelos</h2>
+            
+            <form class="space-y-6">
+                <!-- Informações Pessoais -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="nome" class="block text-gray-300 mb-1">Nome*</label>
+                        <input type="text" id="nome" required 
+                            class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                    </div>
+                    <div>
+                        <label for="sobrenome" class="block text-gray-300 mb-1">Sobrenome*</label>
+                        <input type="text" id="sobrenome" required 
+                            class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                    </div>
+                </div>
+
+                <!-- Idade e CPF -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="idade" class="block text-gray-300 mb-1">Idade*</label>
+                        <input type="number" id="idade" required min="16" max="60"
+                            class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                    </div>
+                    <div>
+                        <label for="cpf" class="block text-gray-300 mb-1">CPF*</label>
+                        <input type="text" id="cpf" required 
+                            class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500" 
+                            placeholder="000.000.000-00">
+                    </div>
+                </div>
+
+                <!-- Medidas Corporais -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div>
+                        <label for="altura" class="block text-gray-300 mb-1">Altura (cm)*</label>
+                        <input type="number" id="altura" required 
+                            class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                    </div>
+                    <div>
+                        <label for="busto" class="block text-gray-300 mb-1">Busto (cm)</label>
+                        <input type="number" id="busto" 
+                            class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                    </div>
+                    <div>
+                        <label for="quadril" class="block text-gray-300 mb-1">Quadril (cm)</label>
+                        <input type="number" id="quadril" 
+                            class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                    </div>
+                </div>
+
+                <!-- Contato -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="email" class="block text-gray-300 mb-1">Email*</label>
+                        <input type="email" id="email" required 
+                            class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                    </div>
+                    <div>
+                        <label for="telefone" class="block text-gray-300 mb-1">Telefone*</label>
+                        <input type="tel" id="telefone" required 
+                            class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500" 
+                            placeholder="(00) 00000-0000">
+                    </div>
+                </div>
+
+                <!-- Endereço -->
+                <div>
+                    <label for="endereco" class="block text-gray-300 mb-1">Endereço Completo*</label>
+                    <textarea id="endereco" rows="2" required
+                        class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500"></textarea>
+                </div>
+
+                <!-- Redes Sociais da modelo -->
+                <div>
+                    <label class="block text-gray-300 mb-1">Redes Sociais</label>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <div class="flex items-center space-x-2 mb-2">
+                                <i data-feather="instagram" class="text-purple-400 w-4 h-4"></i>
+                                <input type="text" placeholder="Instagram" 
+                                    class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <i data-feather="twitter" class="text-purple-400 w-4 h-4"></i>
+                                <input type="text" placeholder="Twitter" 
+                                    class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex items-center space-x-2 mb-2">
+                                <i data-feather="linkedin" class="text-purple-400 w-4 h-4"></i>
+                                <input type="text" placeholder="LinkedIn" 
+                                    class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <i data-feather="facebook" class="text-purple-400 w-4 h-4"></i>
+                                <input type="text" placeholder="Facebook" 
+                                    class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Envios de Portfolio -->
+                <div>
+                    <label class="block text-gray-300 mb-1">Portfólio (Fotos/Vídeos/Book)*</label>
+                    <div class="portfolio-upload rounded-lg p-6 text-center cursor-pointer">
+                        <i data-feather="upload" class="w-8 h-8 text-purple-400 mx-auto mb-2"></i>
+                        <p class="text-gray-300 mb-1">Arraste e solte arquivos aqui ou clique para selecionar</p>
+                        <p class="text-gray-400 text-sm">Formatos aceitos: JPG, PNG, PDF, MP4 (máx. 10MB cada)</p>
+                        <input type="file" id="portfolio" multiple class="hidden">
+                    </div>
+                </div>
+
+                <!-- Experiência do modelo -->
+                <div>
+                    <label for="experiencia" class="block text-gray-300 mb-1">Experiência Profissional</label>
+                    <textarea id="experiencia" rows="3"
+                        class="w-full px-3 py-2 rounded-lg border border-purple-500/50 text-white focus:outline-none focus:ring-1 focus:ring-purple-500"
+                        placeholder="Descreva sua experiência anterior como modelo, se houver"></textarea>
+                </div>
+
+                <!-- Termos de condições e o Botão de enviar -->
+                <div class="mt-8">
+                    <div class="flex items-start mb-4">
+                        <input type="checkbox" id="termos" required class="mt-1 mr-2">
+                        <label for="termos" class="text-gray-300 text-sm">
+                            Li e concordo com os <a href="termos.html" class="text-purple-400 hover:underline">Termos e Condições</a> da agência
+                        </label>
+                    </div>
+                    <button type="submit" 
+                        class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 px-4 rounded-lg transition duration-300 flex items-center justify-center space-x-2">
+                        <span>Enviar Cadastro</span>
+                        <i data-feather="send" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-purple-500/30 py-6 mt-12">
+        <div class="container mx-auto px-4 text-center text-gray-400">
+            <p>© 2023 Agência de Modelos. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

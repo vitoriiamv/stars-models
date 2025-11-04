@@ -1,0 +1,12 @@
+body {
+    /* Fundo em degrade preto para roxo */
+    background: linear-gradient(135deg, black, purple);
+    
+    /* Cor das letras branca */
+    color: white;
+    
+    /* Para garantir que o texto fique legível */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+  }

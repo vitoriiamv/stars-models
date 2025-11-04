@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperação de Senha</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link rel="stylesheet" href="style3.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6b21a8',
+                        secondary: '#000000',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-secondary text-white min-h-screen flex items-center justify-center p-4">
+    <div class="max-w-md w-full bg-primary rounded-xl shadow-2xl overflow-hidden">
+        <div class="p-8">
+            <div class="text-center mb-8">
+                <i data-feather="lock" class="w-16 h-16 mx-auto text-white"></i>
+                <h1 class="text-3xl font-bold mt-4">Recuperar Senha</h1>
+                <p class="mt-2 text-purple-200">Digite seu e-mail para receber o link de recuperação</p>
+            </div>
+
+            <form class="space-y-6">
+                <div>
+                    <label for="email" class="block text-sm font-medium text-purple-100">E-mail</label>
+                    <div class="mt-1 relative rounded-md shadow-sm">
+                        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                            <i data-feather="mail" class="text-purple-300"></i>
+                        </div>
+                        <input type="email" id="email" name="email" class="block w-full pl-10 pr-3 py-3 bg-primary-800 border border-purple-600 rounded-lg text-white placeholder-purple-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="seu@email.com" required>
+                    </div>
+                </div>
+
+                <div>
+                    <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm text-sm font-medium text-white bg-purple-700 hover:bg-purple-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-purple-500 transition-all duration-300">
+                        Enviar Link
+                        <i data-feather="send" class="ml-2"></i>
+                    </button>
+                </div>
+            </form>
+
+            <div class="mt-6 text-center">
+                <a href="login.html" class="text-purple-300 hover:text-white text-sm font-medium flex items-center justify-center">
+                    <i data-feather="arrow-left" class="mr-1"></i>
+                    Voltar para o login
+                </a>
+                
+            </div>
+        </div>
+        
+        <div class="bg-black bg-opacity-20 px-8 py-4 text-center">
+            <p class="text-xs text-purple-300">
+                Não consegue acessar seu e-mail? Entre em contato com o <a href="suporte.html" class="text-white font-medium">Suporte</a>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        feather.replace();
+        
+        // Efeito de digitação para o placeholder
+        const emailInput = document.getElementById('email');
+        const placeholderText = "seu@email.com";
+        let i = 0;
+        
+        function typeWriter() {
+            if (i < placeholderText.length) {
+                emailInput.placeholder += placeholderText.charAt(i);
+                i++;
+                setTimeout(typeWriter, Math.random() * 100 + 50);
+            }
+        }
+        
+        setTimeout(typeWriter, 1000);
+    </script>
+</body>
+</html>

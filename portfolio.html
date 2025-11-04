@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosso Portfólio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="style3.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6b21a8',
+                        secondary: '#000000',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-secondary text-white min-h-screen">
+     <!-- Cabeçalho -->
+   <nav class="flex items-center justify-between px-6 py-4 bg-black bg-opacity-90 border-b border-purple-900">
+    <!-- Logo à esquerda -->
+    <div class="flex items-center space-x-2">
+    <i data-feather="star" class="text-purple-500"></i>
+    <a href="home.html" class="text-2xl font-bold bg-gradient-to-r from-purple-500 to-purple-300 bg-clip-text text-transparent">
+      STARS MODELS
+    </a>
+  </div>
+   </nav>
+
+
+    <div class="max-w-6xl mx-auto px-4 py-12">
+        <h1 class="text-4xl font-bold text-center mb-12 text-purple-300">Nossos Portfólios</h1>
+
+        <!-- Search Form -->
+        <div class="bg-primary p-8 rounded-xl shadow-2xl mb-12">
+            <form action="processar_candidato.php" method="POST" enctype="multipart/form-data" class="grid md:grid-cols-3 gap-4">
+                <div>
+                    <label for="tipo-modelo" class="block text-sm font-medium text-purple-100 mb-1">Tipo de Modelo</label>
+                    <div class="relative">
+                        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                            <i data-feather="user" class="text-purple-300"></i>
+                        </div>
+                        <select id="tipo-modelo" class="block w-full pl-10 pr-3 py-2 bg-primary-800 border border-purple-600 rounded-lg text-black focus:outline-none focus:ring-2 focus:ring-purple-500 appearance-none">
+
+                            <option value="">Todos os tipos</option>
+                            <option value="fashion">Modelo Fashion</option>
+                            <option value="modelo comercial">Modelo Comercial</option>
+                            <option value="influencer">Influencer</option>
+                            <option value="ator">Ator</option>
+                            <option value="atriz">Atriz</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label for="localizacao" class="block text-sm font-medium text-purple-100 mb-1">Localização</label>
+                    <div class="relative">
+                        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                            <i data-feather="map-pin" class="text-purple-300"></i>
+                        </div>
+                        <form method="GET" action="filtrar_portoflio.php">
+                        <select  id="Localização" class="block w-full pl-10 pr-3 py-2 bg-primary-800 border border-purple-600 rounded-lg text-black focus:outline-none focus:ring-2 focus:ring-purple-500 appearance-none">
+
+                            <option value="">Todas as localizações</option>
+                            <option value="brasilia">Brasília</option>
+                            <option value="goias">Goiás</option>
+                            <option value="goiania">Goiania</option>
+                            <option value="sp">São Paulo</option>
+                            <option value="rj">Rio de Janeiro</option>
+                            <option value="minas gerais">Minas Gerais</option>
+                            <option value="mg">Belo Horizonte</option>
+
+                        </select>
+                        </form>
+                    </div>
+                </div>
+                <div class="flex items-end">
+                    <button type="submit" class="w-full bg-purple-700 hover:bg-purple-800 text-white py-2 px-4 rounded-lg transition flex items-center justify-center">
+                        <i data-feather="search" class="mr-2"></i>
+                        Buscar
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Projetos- Trabalhos feitos pela agencia-->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition">
+                <img src="https://cdn.pixabay.com/photo/2022/08/20/05/59/nature-7398357_1280.jpg" alt="Editorial Vogue" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 p-6">
+                    <h3 class="text-xl font-bold mb-1">Editorial Vogue</h3>
+                    <p class="text-purple-200 text-sm mb-2">Modelo Fashion - São Paulo</p>
+                    <div class="flex space-x-2">
+                        <span class="bg-purple-700 text-white text-xs px-2 py-1 rounded">Moda</span>
+                        <span class="bg-black text-white text-xs px-2 py-1 rounded">2025</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition">
+                <img src="https://cdn.pixabay.com/photo/2015/01/15/13/06/woman-600238_960_720.jpg" alt="Editorial Beauty" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 p-6">
+                    <h3 class="text-xl font-bold mb-1">Editorial Beauty</h3>
+                    <p class="text-purple-200 text-sm mb-2">Modelo Comercial - Rio de Janeiro</p>
+                    <div class="flex space-x-2">
+                        <span class="bg-purple-700 text-white text-xs px-2 py-1 rounded">Beauty</span>
+                        <span class="bg-black text-white text-xs px-2 py-1 rounded">2025</span>
+                    </div>
+                </div>
+            </div>
+
+              <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition">
+                <img src="https://cdn.pixabay.com/photo/2018/08/04/20/48/woman-3584435_1280.jpg" alt="Editorial Beauty" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 p-6">
+                    <h3 class="text-xl font-bold mb-1">Editorial Beauty</h3>
+                    <p class="text-purple-200 text-sm mb-2">Modelo Comercial - São Paulo</p>
+                    <div class="flex space-x-2">
+                        <span class="bg-purple-700 text-white text-xs px-2 py-1 rounded">Beauty</span>
+                        <span class="bg-black text-white text-xs px-2 py-1 rounded">2025</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition">
+                <img src="https://cdn.pixabay.com/photo/2016/11/29/01/34/man-1866574_1280.jpg" alt="Dolce & Gabbana" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 p-6">
+                    <h3 class="text-xl font-bold mb-1">Dolce & Gabbana</h3>
+                    <p class="text-purple-200 text-sm mb-2">Modelo Fashion - Belo Horizonte</p>
+                    <div class="flex space-x-2">
+                        <span class="bg-purple-700 text-white text-xs px-2 py-1 rounded">Alta Costura</span>
+                        <span class="bg-black text-white text-xs px-2 py-1 rounded">2022</span>
+                    </div>
+                </div>
+            </div>
+             <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition">
+                <img src="https://cdn.pixabay.com/photo/2015/03/28/00/31/woman-695448_1280.jpg" alt="Dolce & Gabbana" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 p-6">
+                    <h3 class="text-xl font-bold mb-1">Dolce & Gabbana</h3>
+                    <p class="text-purple-200 text-sm mb-2">Modelo Fashion - Belo Horizonte</p>
+                    <div class="flex space-x-2">
+                        <span class="bg-purple-700 text-white text-xs px-2 py-1 rounded">Alta Costura</span>
+                        <span class="bg-black text-white text-xs px-2 py-1 rounded">2022</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition">
+                <img src="https://cdn.pixabay.com/photo/2023/08/11/06/02/bride-8182890_1280.jpg" alt="Editorial de Noivas" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 p-6">
+                    <h3 class="text-xl font-bold mb-1">Editorial de Noivas</h3>
+                    <p class="text-purple-200 text-sm mb-2">Modelo Comercial - Brasília</p>
+                    <div class="flex space-x-2">
+                        <span class="bg-purple-700 text-white text-xs px-2 py-1 rounded">Alta Costura</span>
+                        <span class="bg-black text-white text-xs px-2 py-1 rounded">2022</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition">
+                <img src="https://cdn.pixabay.com/photo/2020/05/08/04/26/girls-5144061_1280.jpg" alt="Zara" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 p-6">
+                    <h3 class="text-xl font-bold mb-1">Zara</h3>
+                    <p class="text-purple-200 text-sm mb-2">Modelo Comercial - São Paulo</p>
+                    <div class="flex space-x-2">
+                        <span class="bg-purple-700 text-white text-xs px-2 py-1 rounded">Alta Costura</span>
+                        <span class="bg-black text-white text-xs px-2 py-1 rounded">2022</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition">
+                <img src="https://cdn.pixabay.com/photo/2024/06/14/13/38/fashion-8829803_1280.jpg" alt="Valentino" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 p-6">
+                    <h3 class="text-xl font-bold mb-1">Valentino</h3>
+                    <p class="text-purple-200 text-sm mb-2">Modelo Comercial - São Paulo</p>
+                    <div class="flex space-x-2">
+                        <span class="bg-purple-700 text-white text-xs px-2 py-1 rounded">Alta Costura</span>
+                        <span class="bg-black text-white text-xs px-2 py-1 rounded">2022</span>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition">
+                <img src="https://cdn.pixabay.com/photo/2023/07/07/03/45/fashion-show-8111584_960_720.jpg" alt="Carolina Herrera" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 p-6">
+                    <h3 class="text-xl font-bold mb-1">Desfile Carolina Herrera</h3>
+                    <p class="text-purple-200 text-sm mb-2">Modelo Fashion - São Paulo</p>
+                    <div class="flex space-x-2">
+                        <span class="bg-purple-700 text-white text-xs px-2 py-1 rounded">Alta Costura</span>
+                        <span class="bg-black text-white text-xs px-2 py-1 rounded">2022</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition">
+                <img src="https://cdn.pixabay.com/photo/2022/10/08/02/48/knitwear-7506176_960_720.jpg" alt="Gucci" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 p-6">
+                    <h3 class="text-xl font-bold mb-1">Gucci Eyewear</h3>
+                    <p class="text-purple-200 text-sm mb-2">Modelo Fashion - Paris</p>
+                    <div class="flex space-x-2">
+                        <span class="bg-purple-700 text-white text-xs px-2 py-1 rounded">Alta Costura</span>
+                        <span class="bg-black text-white text-xs px-2 py-1 rounded">2021</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition">
+                <img src="https://cdn.pixabay.com/photo/2016/10/16/23/33/fashion-show-1746590_1280.jpg" alt="Schiaparelli" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 p-6">
+                    <h3 class="text-xl font-bold mb-1">Desfile Schiaparelli</h3>
+                    <p class="text-purple-200 text-sm mb-2">Modelo Fashion - Paris</p>
+                    <div class="flex space-x-2">
+                        <span class="bg-purple-700 text-white text-xs px-2 py-1 rounded">Fashion</span>
+                        <span class="bg-black text-white text-xs px-2 py-1 rounded">2021</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition">
+                <img src="https://cdn.pixabay.com/photo/2024/02/07/18/22/ai-generated-8559563_1280.jpg" alt="Fendi" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-90"></div>
+                <div class="absolute bottom-0 left-0 p-6">
+                    <h3 class="text-xl font-bold mb-1">Desfile Fendi</h3>
+                    <p class="text-purple-200 text-sm mb-2">Modelo Fashion - São Paulo</p>
+                    <div class="flex space-x-2">
+                        <span class="bg-purple-700 text-white text-xs px-2 py-1 rounded">Fashion</span>
+                        <span class="bg-black text-white text-xs px-2 py-1 rounded">2021</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-12 text-center space-x-4">
+            <a href="home.html" class="inline-flex items-center px-6 py-3 border border-transparent text-sm font-medium rounded-lg shadow-sm text-white bg-purple-700 hover:bg-purple-800 transition">
+                <i data-feather="arrow-left" class="mr-2"></i>
+                Voltar para o início
+            </a>
+           
+        </div>
+    </div>
+
+    
+     <footer class="bg-black py-12 border-t border-purple-900">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-feather="star" class="text-purple-500"></i>
+                        <h2 class="text-xl font-bold text-white">STARS MODELS</h2>
+                    </div>
+                    <p class="text-purple-300 max-w-xs">
+                        Transformando sonhos em realidade na passarela desde 2010.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Empresa</h3>
+                        <ul class="space-y-2">
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Sobre nós</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Notícias</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Nosso Casting</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Links</h3>
+                        <ul class="space-y-2">
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Faça Parte</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Termos</a></li>
+                            <li><a href="login.html" class="text-purple-300 hover:text-white transition">Privacidade</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-4">Contato</h3>
+                        <ul class="space-y-2">
+                            <li class="text-purple-300">StarsModels@gmail.com</li>
+                            <li class="text-purple-300">+55 61 98765-4321</li>
+                            <li class="text-purple-300">Brasília, Brasil</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- Redes Sociais-->
+            <div class="border-t border-purple-900 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-purple-400 mb-4 md:mb-0">© 2025 Stars Models. Todos os direitos reservados.</p>
+                <div class="flex space-x-6">
+                    <a href="https://www.instagram.com/"><i data-feather="instagram" class="text-purple-400 hover:text-white transition"></i></a>
+                    <a href="https://www.facebook.com/?locale=pt_BR"><i data-feather="facebook" class="text-purple-400 hover:text-white transition"></i></a>
+                    <a href="https://www.youtube.com/"><i data-feather="youtube" class="text-purple-400 hover:text-white transition"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
